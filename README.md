@@ -8,7 +8,7 @@ I build apps at [League Softwares](https://www.leaguesoftwares.ai).
 - [**Promptlio**](https://promptlio.app): your prompts, beautifully organized.
 - [**Remote Edge**](https://remoteedge.io): your Mac, anywhere.
 - [**Kartfern**](https://www.kartfern.com): online store, billing and GST invoices.
-- [**Inkwise**](https://inkwise.app): the workspace for the tattoo business.
+- [**Inkwise**](https://github.com/prablabs/inkwise-releases): downloads and releases.
 
 **League Softwares**
 
