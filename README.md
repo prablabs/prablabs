@@ -18,5 +18,5 @@ I build apps at [League Softwares](https://www.leaguesoftwares.ai).
 **Open source**
 
 - [peekymac-cli](https://github.com/prablabs/peekymac-cli): Claude Code and Codex limits and sessions in your terminal.
-- [peekymac-claude](https://github.com/prablabs/peekymac-claude): a read-only plugin so Claude and Codex can answer from PeekyMac: limits, waiting sessions, Mac security and more.
+- [peekymac-plugin](https://github.com/prablabs/peekymac-plugin): a read-only plugin for AI tools (Claude and Codex today, more coming) that answers from PeekyMac: limits, waiting sessions, Mac security and more.
 - [homebrew-tap](https://github.com/prablabs/homebrew-tap): `brew install --cask peekymac`.
